@@ -18517,6 +18517,9 @@
 [submodule "org-osm-link"]
 	path = attic/org-osm-link
 	url = https://github.com/emacsattic/org-osm-link
+[submodule "org-other-agenda"]
+	path = mirror/org-other-agenda
+	url = https://github.com/emacsmirror/org-other-agenda
 [submodule "org-outline-numbering"]
 	path = mirror/org-outline-numbering
 	url = https://github.com/emacsmirror/org-outline-numbering
