@@ -16552,6 +16552,9 @@
 [submodule "multi-line"]
 	path = mirror/multi-line
 	url = https://github.com/emacsmirror/multi-line
+[submodule "multi-magit"]
+	path = mirror/multi-magit
+	url = https://github.com/emacsmirror/multi-magit
 [submodule "multi-mode"]
 	path = mirror/multi-mode
 	url = https://github.com/emacsmirror/multi-mode
