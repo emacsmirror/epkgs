@@ -5122,6 +5122,9 @@
 [submodule "dim-autoload"]
 	path = mirror/dim-autoload
 	url = https://github.com/emacsmirror/dim-autoload
+[submodule "dim-line-numbers"]
+	path = mirror/dim-line-numbers
+	url = https://github.com/emacsmirror/dim-line-numbers
 [submodule "diminish"]
 	path = mirror/diminish
 	url = https://github.com/emacsmirror/diminish
