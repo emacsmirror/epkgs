@@ -15136,6 +15136,9 @@
 [submodule "magic-latex-buffer"]
 	path = mirror/magic-latex-buffer
 	url = https://github.com/emacsmirror/magic-latex-buffer
+[submodule "magicalii-mode"]
+	path = mirror/magicalii-mode
+	url = https://github.com/emacsmirror/magicalii-mode
 [submodule "magik-company"]
 	path = attic/magik-company
 	url = https://github.com/emacsattic/magik-company
