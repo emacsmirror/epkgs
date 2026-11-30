@@ -5305,6 +5305,9 @@
 [submodule "dired-xattr"]
 	path = mirror/dired-xattr
 	url = https://github.com/emacsmirror/dired-xattr
+[submodule "dired-z"]
+	path = mirror/dired-z
+	url = https://github.com/emacsmirror/dired-z
 [submodule "diredc"]
 	path = mirror/diredc
 	url = https://github.com/emacsmirror/diredc
