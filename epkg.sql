@@ -110154,7 +110154,6 @@ INSERT INTO gnu_elpa_recipes VALUES('github','"yaml"','t','"https://github.com/z
 INSERT INTO gnu_elpa_recipes VALUES('github','"yasnippet"','t','"https://github.com/joaotavora/yasnippet"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"yasnippet"');
 INSERT INTO gnu_elpa_recipes VALUES('codeberg','"ztree"','t','"https://codeberg.org/fourier/ztree"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"ztree"');
 INSERT INTO gnu_elpa_recipes VALUES('sourcehut','"zuul"','t','"https://git.sr.ht/~niklaseklund/zuul.el"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"README.md"','"CHANGELOG.org"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"zuul"');
-INSERT INTO gnu_elpa_recipes VALUES('git','"gnosis"','t','"https://git.thanosapollo.org/emacs-gnosis"',NULL,NULL,'"lisp"',NULL,NULL,NULL,'"docs/gnosis.org"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"gnosis"');
 INSERT INTO gnu_elpa_recipes VALUES('nongnu','"emacs-lisp-intro-es"','t','"https://git.savannah.nongnu.org:/git/elisp-es.git"',NULL,NULL,NULL,NULL,NULL,NULL,'"emacs-lisp-intro-es.texi"',NULL,NULL,NULL,'"emacs-lisp-intro-es.texi"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"emacs-lisp-intro-es"');
 INSERT INTO gnu_elpa_recipes VALUES('github','"org-mem"','t','"https://github.com/meedstrom/org-mem"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"org-mem"');
 INSERT INTO gnu_elpa_recipes VALUES('github','"truename-cache"','t','"https://github.com/meedstrom/truename-cache"',NULL,NULL,NULL,NULL,NULL,NULL,'"README.org"','ignore',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"truename-cache"');
@@ -110172,13 +110171,12 @@ INSERT INTO gnu_elpa_recipes VALUES('github','"dmsg"','t','"https://github.com/h
 INSERT INTO gnu_elpa_recipes VALUES('sourcehut','"trust-manager"','t','"https://git.sr.ht/~eshel/trust-manager"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"trust-manager"');
 INSERT INTO gnu_elpa_recipes VALUES('codeberg','"with-command-redo"','t','"https://codeberg.org/ideasman42/emacs-with-command-redo"',NULL,NULL,NULL,'("LICENSE")',NULL,NULL,NULL,'"readme.rst"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"with-command-redo"');
 INSERT INTO gnu_elpa_recipes VALUES('internal','"wconf"','t',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"wconf"');
-INSERT INTO gnu_elpa_recipes VALUES('git','"ffs"','t','"https://git.kelar.org/~bandali/ffs"',NULL,NULL,NULL,'("COPYING")',NULL,NULL,'"ffs.texi"','"README.md"','"NEWS"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"ffs"');
+INSERT INTO gnu_elpa_recipes VALUES('git','"ffs"','t','"https://www.shemshak.org/~amin/ffs"',NULL,NULL,NULL,'("COPYING")',NULL,NULL,'"ffs.texi"','"README.md"','"NEWS"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"ffs"');
 INSERT INTO gnu_elpa_recipes VALUES('github','"ibuffer-sidebar"','t','"https://github.com/jojojames/ibuffer-sidebar"',NULL,NULL,NULL,'("LICENSE" "screenshots")',NULL,NULL,NULL,'"readme.org"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"ibuffer-sidebar"');
 INSERT INTO gnu_elpa_recipes VALUES('sourcehut','"sendai-theme"','t','"https://git.sr.ht/~jimporter/sendai-theme"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"README.md"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"sendai-theme"');
 INSERT INTO gnu_elpa_recipes VALUES('codeberg','"lisp-ts-mode"','t','"https://codeberg.org/zshaftel/lisp-ts-mode"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"lisp-ts-mode"');
 INSERT INTO gnu_elpa_recipes VALUES('github','"qrencode"','t','"https://github.com/ruediger/qrencode-el"',NULL,NULL,NULL,'("LICENSE.md")',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"qrencode"');
 INSERT INTO gnu_elpa_recipes VALUES('github','"dired-sidebar"','t','"https://github.com/jojojames/dired-sidebar"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"dired-sidebar"');
-INSERT INTO gnu_elpa_recipes VALUES('git','"keymap-popup"','t','"https://git.thanosapollo.org/emacs-keymap-popup"',NULL,NULL,NULL,NULL,NULL,NULL,'"docs/keymap-popup.org"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"keymap-popup"');
 INSERT INTO gnu_elpa_recipes VALUES('internal','"forgejo"','t',NULL,NULL,NULL,'"lisp"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"forgejo"');
 INSERT INTO gnu_elpa_recipes VALUES('internal','"org-gnosis"','t',NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"doc/org-gnosis.org"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"org-gnosis"');
 INSERT INTO gnu_elpa_recipes VALUES('codeberg','"slang-ts-mode"','t','"https://codeberg.org/Hikari/slang-ts-mode"',NULL,NULL,NULL,'("LICENSE")',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"slang-ts-mode"');
@@ -110192,6 +110190,8 @@ INSERT INTO gnu_elpa_recipes VALUES('codeberg','"xc"','t','"https://codeberg.org
 INSERT INTO gnu_elpa_recipes VALUES('codeberg','"emureader"','t','"https://codeberg.org/MonadicSheep/emureader"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"emureader"');
 INSERT INTO gnu_elpa_recipes VALUES('github','"modus-vague"','t','"https://github.com/paniash/modus-vague.git"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"modus-vague"');
 INSERT INTO gnu_elpa_recipes VALUES('codeberg','"readline-completion"','t','"https://codeberg.org/astoff/readline-completion.el"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"readline-completion"');
+INSERT INTO gnu_elpa_recipes VALUES('internal','"gnosis"','t',NULL,NULL,NULL,'"lisp"',NULL,NULL,NULL,'"docs/gnosis.org"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"gnosis"');
+INSERT INTO gnu_elpa_recipes VALUES('internal','"keymap-popup"','t',NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"docs/keymap-popup.org"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"keymap-popup"');
 CREATE TABLE var_ignored_repos (k , v );
 INSERT INTO var_ignored_repos VALUES('"https://github.com/madara123pain/unique-emacs-theme-pack"','"limited appeal"');
 CREATE TABLE var_suspended (k , v );
