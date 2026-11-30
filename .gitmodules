@@ -24370,6 +24370,9 @@
 [submodule "super-save"]
 	path = mirror/super-save
 	url = https://github.com/emacsmirror/super-save
+[submodule "superchat"]
+	path = mirror/superchat
+	url = https://github.com/emacsmirror/superchat
 [submodule "superego"]
 	path = attic/superego
 	url = https://github.com/emacsattic/superego
