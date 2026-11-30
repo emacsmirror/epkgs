@@ -7876,6 +7876,9 @@
 [submodule "exc"]
 	path = mirror/exc
 	url = https://github.com/emacsmirror/exc
+[submodule "excali-mode"]
+	path = mirror/excali-mode
+	url = https://github.com/emacsmirror/excali-mode
 [submodule "excorporate"]
 	path = mirror/excorporate
 	url = https://github.com/emacsmirror/excorporate
