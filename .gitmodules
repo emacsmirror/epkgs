@@ -15661,6 +15661,9 @@
 [submodule "mct"]
 	path = mirror/mct
 	url = https://github.com/emacsmirror/mct
+[submodule "md-mode"]
+	path = mirror/md-mode
+	url = https://github.com/emacsmirror/md-mode
 [submodule "md-readme"]
 	path = mirror/md-readme
 	url = https://github.com/emacsmirror/md-readme
