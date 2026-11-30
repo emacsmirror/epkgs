@@ -18781,6 +18781,9 @@
 [submodule "org-table-sticky-header"]
 	path = mirror/org-table-sticky-header
 	url = https://github.com/emacsmirror/org-table-sticky-header
+[submodule "org-table-widget"]
+	path = mirror/org-table-widget
+	url = https://github.com/emacsmirror/org-table-widget
 [submodule "org-tag-beautify"]
 	path = mirror/org-tag-beautify
 	url = https://github.com/emacsmirror/org-tag-beautify
