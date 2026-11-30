@@ -18673,6 +18673,9 @@
 [submodule "org-roam-ui"]
 	path = mirror/org-roam-ui
 	url = https://github.com/emacsmirror/org-roam-ui
+[submodule "org-roam-viz"]
+	path = mirror/org-roam-viz
+	url = https://github.com/emacsmirror/org-roam-viz
 [submodule "org-ros"]
 	path = mirror/org-ros
 	url = https://github.com/emacsmirror/org-ros
