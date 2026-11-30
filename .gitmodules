@@ -7141,6 +7141,9 @@
 [submodule "ept"]
 	path = attic/ept
 	url = https://github.com/emacsattic/ept
+[submodule "epub-reader"]
+	path = mirror/epub-reader
+	url = https://github.com/emacsmirror/epub-reader
 [submodule "epx"]
 	path = mirror/epx
 	url = https://github.com/emacsmirror/epx
