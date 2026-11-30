@@ -15127,6 +15127,9 @@
 [submodule "magent"]
 	path = mirror/magent
 	url = https://github.com/emacsmirror/magent
+[submodule "magento-cache-clean"]
+	path = mirror/magento-cache-clean
+	url = https://github.com/emacsmirror/magento-cache-clean
 [submodule "magic-filetype"]
 	path = mirror/magic-filetype
 	url = https://github.com/emacsmirror/magic-filetype
