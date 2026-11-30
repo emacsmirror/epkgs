@@ -7873,6 +7873,9 @@
 [submodule "exato"]
 	path = mirror/exato
 	url = https://github.com/emacsmirror/exato
+[submodule "exc"]
+	path = mirror/exc
+	url = https://github.com/emacsmirror/exc
 [submodule "excorporate"]
 	path = mirror/excorporate
 	url = https://github.com/emacsmirror/excorporate
