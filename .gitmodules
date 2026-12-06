@@ -25018,6 +25018,9 @@
 [submodule "termbright-theme"]
 	path = mirror/termbright-theme
 	url = https://github.com/emacsmirror/termbright-theme
+[submodule "terminal-colors"]
+	path = mirror/terminal-colors
+	url = https://github.com/emacsmirror/terminal-colors
 [submodule "terminal-focus-reporting"]
 	path = attic/terminal-focus-reporting
 	url = https://github.com/emacsattic/terminal-focus-reporting
