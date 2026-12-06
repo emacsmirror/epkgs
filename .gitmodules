@@ -6898,6 +6898,9 @@
 [submodule "emdroid"]
 	path = attic/emdroid
 	url = https://github.com/emacsattic/emdroid
+[submodule "emeld"]
+	path = mirror/emeld
+	url = https://github.com/emacsmirror/emeld
 [submodule "ement"]
 	path = mirror/ement
 	url = https://github.com/emacsmirror/ement
