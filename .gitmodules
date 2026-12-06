@@ -22655,8 +22655,8 @@
 	path = attic/screenplay
 	url = https://github.com/emacsattic/screenplay
 [submodule "screensend"]
-	path = mirror/screensend
-	url = https://github.com/emacsmirror/screensend
+	path = attic/screensend
+	url = https://github.com/emacsattic/screensend
 [submodule "screenshot"]
 	path = mirror/screenshot
 	url = https://github.com/emacsmirror/screenshot
