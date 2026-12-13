@@ -110496,7 +110496,7 @@ INSERT INTO gnu_elpa_recipes VALUES('github','"el-job"','t','"https://github.com
 INSERT INTO gnu_elpa_recipes VALUES('github','"elisa"','t','"https://github.com/s-kostyaev/elisa"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"elisa"');
 INSERT INTO gnu_elpa_recipes VALUES('github','"ellama"','t','"https://github.com/s-kostyaev/ellama"',NULL,NULL,NULL,NULL,NULL,NULL,'"README.org"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"ellama"');
 INSERT INTO gnu_elpa_recipes VALUES('sourcehut','"emacs-gc-stats"','t','"https://git.sr.ht/~yantar92/emacs-gc-stats"',NULL,NULL,NULL,'("COPYING")',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"emacs-gc-stats"');
-INSERT INTO gnu_elpa_recipes VALUES('codeberg','"emacs-lisp-intro-nl"',NULL,'"https://codeberg.org/mattof/emacs-lisp-intro-nl"',NULL,NULL,NULL,NULL,NULL,NULL,'"emacs-lisp-intro-nl.texi"',NULL,NULL,NULL,'"emacs-lisp-intro-nl.texi"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"emacs-lisp-intro-nl"');
+INSERT INTO gnu_elpa_recipes VALUES('codeberg','"emacs-lisp-intro-nl"','t','"https://codeberg.org/mattof/emacs-lisp-intro-nl"',NULL,NULL,NULL,NULL,NULL,NULL,'"emacs-lisp-intro-nl.texi"',NULL,NULL,NULL,'"emacs-lisp-intro-nl.texi"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"emacs-lisp-intro-nl"');
 INSERT INTO gnu_elpa_recipes VALUES('github','"embark"','t','"https://github.com/oantolin/embark"',NULL,NULL,NULL,'("embark-consult.el" "avy-embark-collect.el")',NULL,NULL,'"embark.texi"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"embark"');
 INSERT INTO gnu_elpa_recipes VALUES('github','"embark-consult"','t','"https://github.com/oantolin/embark"',NULL,NULL,NULL,'("embark.el" "embark.texi" "avy-embark-collect.el" "embark-org.el")',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"embark"');
 INSERT INTO gnu_elpa_recipes VALUES('github','"ement"','t','"https://github.com/alphapapa/ement.el.git"',NULL,NULL,NULL,NULL,NULL,NULL,'"README.org"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"stable"',NULL,NULL,'"ement"');
@@ -110731,6 +110731,8 @@ INSERT INTO gnu_elpa_recipes VALUES('github','"modus-vague"','t','"https://githu
 INSERT INTO gnu_elpa_recipes VALUES('codeberg','"readline-completion"','t','"https://codeberg.org/astoff/readline-completion.el"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"readline-completion"');
 INSERT INTO gnu_elpa_recipes VALUES('internal','"gnosis"','t',NULL,NULL,NULL,'"lisp"',NULL,NULL,NULL,'"docs/gnosis.org"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"gnosis"');
 INSERT INTO gnu_elpa_recipes VALUES('internal','"keymap-popup"','t',NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"docs/keymap-popup.org"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"keymap-popup"');
+INSERT INTO gnu_elpa_recipes VALUES('github','"denote-data"','t','"https://github.com/protesilaos/denote-data"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"README.md"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL);
+INSERT INTO gnu_elpa_recipes VALUES('codeberg','"key-game"','t','"https://codeberg.org/strawburster/key-game"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL);
 CREATE TABLE var_ignored_repos (k , v );
 INSERT INTO var_ignored_repos VALUES('"https://github.com/madara123pain/unique-emacs-theme-pack"','"limited appeal"');
 CREATE TABLE var_suspended (k , v );
