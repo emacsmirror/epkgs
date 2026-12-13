@@ -6745,6 +6745,9 @@
 [submodule "elserv"]
 	path = attic/elserv
 	url = https://github.com/emacsattic/elserv
+[submodule "elspell"]
+	path = mirror/elspell
+	url = https://github.com/emacsmirror/elspell
 [submodule "elsqlite"]
 	path = mirror/elsqlite
 	url = https://github.com/emacsmirror/elsqlite
