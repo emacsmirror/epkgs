@@ -13840,6 +13840,9 @@
 [submodule "key-combo"]
 	path = mirror/key-combo
 	url = https://github.com/emacsmirror/key-combo
+[submodule "key-game"]
+	path = mirror/key-game
+	url = https://github.com/emacsmirror/key-game
 [submodule "key-intercept"]
 	path = mirror/key-intercept
 	url = https://github.com/emacsmirror/key-intercept
