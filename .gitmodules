@@ -17953,6 +17953,9 @@
 [submodule "opencl-c-mode"]
 	path = mirror/opencl-c-mode
 	url = https://github.com/emacsmirror/opencl-c-mode
+[submodule "opencode"]
+	path = mirror/opencode
+	url = https://github.com/emacsmirror/opencode
 [submodule "opener"]
 	path = mirror/opener
 	url = https://github.com/emacsmirror/opener
