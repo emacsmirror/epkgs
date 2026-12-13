@@ -21317,8 +21317,8 @@
 	path = mirror/quickfix-mode
 	url = https://github.com/emacsmirror/quickfix-mode
 [submodule "quickref"]
-	path = mirror/quickref
-	url = https://github.com/emacsmirror/quickref
+	path = attic/quickref
+	url = https://github.com/emacsattic/quickref
 [submodule "quickrun"]
 	path = mirror/quickrun
 	url = https://github.com/emacsmirror/quickrun
