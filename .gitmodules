@@ -2863,6 +2863,9 @@
 [submodule "chip8"]
 	path = mirror/chip8
 	url = https://github.com/emacsmirror/chip8
+[submodule "chirp"]
+	path = mirror/chirp
+	url = https://github.com/emacsmirror/chirp
 [submodule "chocolate-theme"]
 	path = mirror/chocolate-theme
 	url = https://github.com/emacsmirror/chocolate-theme
