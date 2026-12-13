@@ -21467,8 +21467,8 @@
 	path = mirror/rbtagger
 	url = https://github.com/emacsmirror/rbtagger
 [submodule "rc-mode"]
-	path = mirror/rc-mode
-	url = https://github.com/emacsmirror/rc-mode
+	path = attic/rc-mode
+	url = https://github.com/emacsattic/rc-mode
 [submodule "rcfiles"]
 	path = mirror/rcfiles
 	url = https://github.com/emacsmirror/rcfiles
