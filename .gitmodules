@@ -15205,6 +15205,9 @@
 [submodule "magit-find-file"]
 	path = mirror/magit-find-file
 	url = https://github.com/emacsmirror/magit-find-file
+[submodule "magit-flow"]
+	path = mirror/magit-flow
+	url = https://github.com/emacsmirror/magit-flow
 [submodule "magit-gerrit"]
 	path = mirror/magit-gerrit
 	url = https://github.com/emacsmirror/magit-gerrit
