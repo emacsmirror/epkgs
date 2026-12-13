@@ -5921,8 +5921,8 @@
 	path = mirror/easky
 	url = https://github.com/emacsmirror/easky
 [submodule "easy-after-load"]
-	path = mirror/easy-after-load
-	url = https://github.com/emacsmirror/easy-after-load
+	path = attic/easy-after-load
+	url = https://github.com/emacsattic/easy-after-load
 [submodule "easy-escape"]
 	path = mirror/easy-escape
 	url = https://github.com/emacsmirror/easy-escape
