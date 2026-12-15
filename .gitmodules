@@ -274,6 +274,9 @@
 [submodule "act-mode"]
 	path = mirror/act-mode
 	url = https://github.com/emacsmirror/act-mode
+[submodule "action-proxy"]
+	path = mirror/action-proxy
+	url = https://github.com/emacsmirror/action-proxy
 [submodule "actionscript-mode"]
 	path = mirror/actionscript-mode
 	url = https://github.com/emacsmirror/actionscript-mode
