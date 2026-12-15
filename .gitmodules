@@ -19501,6 +19501,9 @@
 [submodule "parasep"]
 	path = attic/parasep
 	url = https://github.com/emacsattic/parasep
+[submodule "paravent"]
+	path = mirror/paravent
+	url = https://github.com/emacsmirror/paravent
 [submodule "parchment-theme"]
 	path = mirror/parchment-theme
 	url = https://github.com/emacsmirror/parchment-theme
