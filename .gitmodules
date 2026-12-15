@@ -22270,6 +22270,9 @@
 [submodule "rrepo"]
 	path = mirror/rrepo
 	url = https://github.com/emacsmirror/rrepo
+[submodule "rrepo-elp"]
+	path = mirror/rrepo-elp
+	url = https://github.com/emacsmirror/rrepo-elp
 [submodule "rs-info"]
 	path = attic/rs-info
 	url = https://github.com/emacsattic/rs-info
