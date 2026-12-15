@@ -22714,6 +22714,9 @@
 [submodule "screenshot"]
 	path = mirror/screenshot
 	url = https://github.com/emacsmirror/screenshot
+[submodule "screenshot-capture"]
+	path = mirror/screenshot-capture
+	url = https://github.com/emacsmirror/screenshot-capture
 [submodule "scribble-mode"]
 	path = mirror/scribble-mode
 	url = https://github.com/emacsmirror/scribble-mode
