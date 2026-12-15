@@ -19879,6 +19879,9 @@
 [submodule "persp-projectile"]
 	path = mirror/persp-projectile
 	url = https://github.com/emacsmirror/persp-projectile
+[submodule "persp-topics"]
+	path = mirror/persp-topics
+	url = https://github.com/emacsmirror/persp-topics
 [submodule "perspective"]
 	path = mirror/perspective
 	url = https://github.com/emacsmirror/perspective
