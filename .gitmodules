@@ -22246,6 +22246,9 @@
 [submodule "rpn-old"]
 	path = attic/rpn-old
 	url = https://github.com/emacsattic/rpn-old
+[submodule "rrepo"]
+	path = mirror/rrepo
+	url = https://github.com/emacsmirror/rrepo
 [submodule "rs-info"]
 	path = attic/rs-info
 	url = https://github.com/emacsattic/rs-info
