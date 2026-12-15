@@ -3415,6 +3415,9 @@
 [submodule "comet-trail"]
 	path = mirror/comet-trail
 	url = https://github.com/emacsmirror/comet-trail
+[submodule "comic-reader"]
+	path = mirror/comic-reader
+	url = https://github.com/emacsmirror/comic-reader
 [submodule "comics"]
 	path = attic/comics
 	url = https://github.com/emacsattic/comics
