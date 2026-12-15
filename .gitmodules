@@ -10783,6 +10783,9 @@
 [submodule "greymatters-theme"]
 	path = mirror/greymatters-theme
 	url = https://github.com/emacsmirror/greymatters-theme
+[submodule "grid-select"]
+	path = mirror/grid-select
+	url = https://github.com/emacsmirror/grid-select
 [submodule "griffin"]
 	path = mirror/griffin
 	url = https://github.com/emacsmirror/griffin
