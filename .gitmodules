@@ -10831,6 +10831,9 @@
 [submodule "gruvbox-theme"]
 	path = mirror/gruvbox-theme
 	url = https://github.com/emacsmirror/gruvbox-theme
+[submodule "gs-buf"]
+	path = mirror/gs-buf
+	url = https://github.com/emacsmirror/gs-buf
 [submodule "gscholar-bibtex"]
 	path = mirror/gscholar-bibtex
 	url = https://github.com/emacsmirror/gscholar-bibtex
