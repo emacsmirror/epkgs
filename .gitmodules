@@ -10834,9 +10834,6 @@
 [submodule "gs-buf"]
 	path = mirror/gs-buf
 	url = https://github.com/emacsmirror/gs-buf
-[submodule "gs-fun"]
-	path = mirror/gs-fun
-	url = https://github.com/emacsmirror/gs-fun
 [submodule "gs-rrepo"]
 	path = mirror/gs-rrepo
 	url = https://github.com/emacsmirror/gs-rrepo
