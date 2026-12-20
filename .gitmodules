@@ -2768,8 +2768,8 @@
 	path = mirror/chapel-mode
 	url = https://github.com/emacsmirror/chapel-mode
 [submodule "char-menu"]
-	path = mirror/char-menu
-	url = https://github.com/emacsmirror/char-menu
+	path = attic/char-menu
+	url = https://github.com/emacsattic/char-menu
 [submodule "charmap"]
 	path = mirror/charmap
 	url = https://github.com/emacsmirror/charmap
