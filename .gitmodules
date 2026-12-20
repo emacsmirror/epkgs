@@ -4502,8 +4502,8 @@
 	path = attic/cygwin-terminal-clipboard
 	url = https://github.com/emacsattic/cygwin-terminal-clipboard
 [submodule "cyphejor"]
-	path = mirror/cyphejor
-	url = https://github.com/emacsmirror/cyphejor
+	path = attic/cyphejor
+	url = https://github.com/emacsattic/cyphejor
 [submodule "cypher-mode"]
 	path = mirror/cypher-mode
 	url = https://github.com/emacsmirror/cypher-mode
