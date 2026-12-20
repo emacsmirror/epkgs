@@ -28106,8 +28106,8 @@
 	path = mirror/zig-ts-mode
 	url = https://github.com/emacsmirror/zig-ts-mode
 [submodule "ziggy-mode"]
-	path = mirror/ziggy-mode
-	url = https://github.com/emacsmirror/ziggy-mode
+	path = attic/ziggy-mode
+	url = https://github.com/emacsattic/ziggy-mode
 [submodule "zim-wiki-mode"]
 	path = mirror/zim-wiki-mode
 	url = https://github.com/emacsmirror/zim-wiki-mode
