@@ -110576,7 +110576,7 @@ INSERT INTO nongnu_elpa_recipes VALUES('github','"au-themes"','t','"https://gith
 INSERT INTO nongnu_elpa_recipes VALUES('internal','"codex-ide"','t',NULL,NULL,'"lisp"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"codex-ide"');
 INSERT INTO nongnu_elpa_recipes VALUES('github','"hermes"','t','"https://github.com/yurii-tov/emacs-hermes"',NULL,'"lisp"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"hermes"');
 INSERT INTO nongnu_elpa_recipes VALUES('internal','"jabber"','t',NULL,NULL,'"lisp"',NULL,NULL,NULL,NULL,NULL,'"CHANGELOG.org"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"jabber"');
-INSERT INTO nongnu_elpa_recipes VALUES('github','"elspell"',NULL,'"https://github.com/astoff/elspell"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"elspell"');
+INSERT INTO nongnu_elpa_recipes VALUES('github','"elspell"','t','"https://github.com/astoff/elspell"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"elspell"');
 CREATE TABLE gnu_elpa_recipes (class NOT NULL, name NOT NULL PRIMARY KEY, released , url , core , main_file , lisp_dir , ignored_files , excludes , renames , doc , readme , news , shell_command , make , texinfo , auto_sync , merge , branch , release_branch , rolling_release , version_map , epkg_package );
 INSERT INTO gnu_elpa_recipes VALUES('internal','"ada-mode"','t',NULL,NULL,NULL,NULL,NULL,NULL,NULL,'("ada-mode.texi")',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'t',NULL,NULL,'"ada-mode"');
 INSERT INTO gnu_elpa_recipes VALUES('internal','"ada-ref-man"','t',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"ada-ref-man"');
