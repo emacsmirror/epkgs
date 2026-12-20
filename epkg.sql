@@ -9916,6 +9916,7 @@ INSERT INTO packages VALUES('codeberg','"screenshot-capture"','"df3a6fae4a47dec0
 INSERT INTO packages VALUES('codeberg','"gs-buf"','"7e5136ddc5a55ff50a417cfa09475619a0b6283f"','"https://codeberg.org/ZeniesQis/gs-buf"','"https://github.com/emacsmirror/gs-buf"','"gs-buf"','"ZeniesQis"','"gs-buf"',NULL,NULL,NULL,'"https://codeberg.org/ZeniesQis/gs-buf"','"https://codeberg.org/ZeniesQis/gs-buf.git.el"','"https://github.com/emacsmirror/gs-buf"',NULL,'"GPL-3.0-or-later"','"2025"','"20261217"','"Grid-Select buffer functions"','"These are buffer list, selection and cycling functions.\nThe buffer list can come from different sources and there is\naccomodations for popper buffer lists as well.\n\nSources are :all or nil, :perspective, :projectile, or :project.\n\nThere is a list of configurations which can be\nmodified or added to as you wish.\n\nSelect buffer will ask for a configuration\nfrom a selection when called interactively.\n\n - gs-buf-select\n - gs-buf-auto-select\n - gs-buf--select\n - gs-buf-kill\n - gs-buf-buffers\n - gs-buf-buffers-with-config\n - gs-buf-buffer-names\n - gs-buf-buffer-names-with-config\n\n - gs-buf-auto-next-ring\n - gs-buf-auto-previous-ring\n - gs-buf-next-ring\n - gs-buf-previous-ring\n"','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound',NULL,NULL,NULL,NULL,'"main"','eieio-unbound','t',NULL);
 INSERT INTO packages VALUES('codeberg','"gs-rrepo"','"b8b62d301ccef4781383ea11508503ab7018749f"','"https://codeberg.org/ZeniesQis/gs-rrepo"','"https://github.com/emacsmirror/gs-rrepo"','"gs-rrepo"','"ZeniesQis"','"gs-rrepo"',NULL,NULL,NULL,'"https://codeberg.org/ZeniesQis/gs-rrepo"','"https://codeberg.org/ZeniesQis/gs-rrepo.git.el"','"https://github.com/emacsmirror/gs-rrepo"',NULL,'"GPL-3.0-or-later"','"2025"','"20261217"','"Grid select for Rrepo"','"Grid selects for common Rrepo functions so they are easy to\nto do from anywhere.\n"','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound',NULL,NULL,NULL,NULL,'"main"','eieio-unbound','t',NULL);
 INSERT INTO packages VALUES('codeberg','"org-zola"','"ffe38c918d7ace1203ad868cdae285018fc25f48"','"https://codeberg.org/ZeniesQis/org-zola"','"https://github.com/emacsmirror/org-zola"','"org-zola"','"ZeniesQis"','"org-zola"',NULL,NULL,NULL,'"https://codeberg.org/ZeniesQis/org-zola"','"https://codeberg.org/ZeniesQis/org-zola.git"','"https://github.com/emacsmirror/org-zola"',NULL,'"GPL-3.0-or-later"','"2026"','"20261219"','"Export zola posts from org entries"','"This an Org to Zola markdown exporter. It tries to use an org-publish\nconfiguration, but has fall backs if not available.\n\n(require ''org-zola)\n(setq org-zola-publish-dir \"~/play/Documents/ZeniesQis/\"\n      org-zola-base-section \"posts\";;       org-zola-default-image-size 800)\n\nUse Zola-org-capture to create a zola post org entry.\n\nto publish\n\nM-x org-zola-export-current-entry\n\nSee the manual for more information.\n"','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound',NULL,NULL,NULL,NULL,'"main"','eieio-unbound','t',NULL);
+INSERT INTO packages VALUES('codeberg','"gs-fun"','"f5ffeac77de04e419d654246fc4f440bf0ed359b"','"https://codeberg.org/ZeniesQis/gs-fun"','"https://github.com/emacsmirror/gs-fun"','"gs-fun"','"ZeniesQis"','"gs-fun"',NULL,NULL,NULL,'"https://codeberg.org/ZeniesQis/gs-fun"','"https://codeberg.org/ZeniesQis/gs-fun.git.el"','"https://github.com/emacsmirror/gs-fun"',NULL,'"GPL-3.0-or-later"','"2025"','"20261217"','"Grid-Select fun functions"','"Grid-Select functions for fun or Grid-select fun functions. Useful\nsimple functions that leverage grid select to make nice interfaces.\n\nThe windows grid-select is fun, and gave the impetus to change the\nthe name of this to gs-fun., gs-fun-windows is a small\nselect grid for balance, split-right, split-below, delete and\ndelete-others.  It was an easy experiment and it''s actually nice.\nThis function has grown further as a tester of grid-select.\nGrid select  now has `continue'' which is an internal recursion for\ngrid-selects that do repeatable actions like `gs-fun-windows''.\nIt also now has `auto-select'' and 4 new choices which are:\nUp!, Right!, Down! Left!.  Typing ! completely changes the\nthe grid to one for moving.\n\nEverything here uses grid-select.  There are also a few nice\nfaces that work well with Grid-Select\n\nAll the buffer select code has gone to make a new home.\nhttps://codeberg.org/ZeniesQis/gs-buf.git\n\nAll the screenshot code has a new home.\nhttps://codeberg.org/ZeniesQis/screenshot-capture.git\n\nAll the rrepo-persptopics code has a new home.\nhttps://codeberg.org/ZeniesQis/rrepo-pt.git\n\nThe functions:\n\n - gs-fun-windows\n"','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound','eieio-unbound',NULL,NULL,NULL,NULL,'"main"','eieio-unbound','t',NULL);
 CREATE TABLE libraries (package NOT NULL, library NOT NULL, PRIMARY KEY (package, library), FOREIGN KEY (package) REFERENCES packages (name) ON DELETE CASCADE);
 INSERT INTO libraries VALUES('"bookmark+"','"bookmark+-1.el"');
 INSERT INTO libraries VALUES('"bookmark+"','"bookmark+-bmu.el"');
@@ -34274,6 +34275,7 @@ INSERT INTO provided VALUES('"virtual-comment"','virtual-comment-agent',NULL,NUL
 INSERT INTO provided VALUES('"shen-elisp"','shen-elisp-ffi',NULL,NULL);
 INSERT INTO provided VALUES('"org-zola"','org-zola',NULL,NULL);
 INSERT INTO provided VALUES('"org-zola"','org-zola-capture',NULL,NULL);
+INSERT INTO provided VALUES('"gs-fun"','gs-fun',NULL,NULL);
 CREATE TABLE required (package NOT NULL, feature NOT NULL, hard , ease , "drop" , PRIMARY KEY (package, feature), FOREIGN KEY (package) REFERENCES packages (name) ON DELETE CASCADE);
 INSERT INTO required VALUES('"add-lispdir"','info','t',NULL,NULL);
 INSERT INTO required VALUES('"admb"','outline','t',NULL,NULL);
@@ -65453,6 +65455,8 @@ INSERT INTO required VALUES('"org-zola"','org-capture','t',NULL,NULL);
 INSERT INTO required VALUES('"org-zola"','ox-gfm','t',NULL,NULL);
 INSERT INTO required VALUES('"org-zola"','ox-md','t',NULL,NULL);
 INSERT INTO required VALUES('"org-zola"','tomelr','t',NULL,NULL);
+INSERT INTO required VALUES('"gs-fun"','f','t',NULL,NULL);
+INSERT INTO required VALUES('"gs-fun"','grid-select','t',NULL,NULL);
 CREATE TABLE keywords (package NOT NULL, keyword NOT NULL, PRIMARY KEY (package, keyword), FOREIGN KEY (package) REFERENCES packages (name) ON DELETE CASCADE);
 INSERT INTO keywords VALUES('"abacus"','games');
 INSERT INTO keywords VALUES('"actr-mode"','act-r');
@@ -82947,6 +82951,7 @@ INSERT INTO keywords VALUES('"screenshot-capture"','convenience');
 INSERT INTO keywords VALUES('"gs-buf"','convenience');
 INSERT INTO keywords VALUES('"gs-rrepo"','convenience');
 INSERT INTO keywords VALUES('"org-zola"','convenience');
+INSERT INTO keywords VALUES('"gs-fun"','convenience');
 CREATE TABLE authors (package NOT NULL, name , email , PRIMARY KEY (package, name, email), FOREIGN KEY (package) REFERENCES packages (name) ON DELETE CASCADE);
 INSERT INTO authors VALUES('"abacus"','"Valvassori Moïse"','"moise@valvassori.org"');
 INSERT INTO authors VALUES('"actr-mode"','"Hedderik van Rijn"','"hvr-actrmode@van-rijn.org"');
@@ -92404,6 +92409,7 @@ INSERT INTO authors VALUES('"screenshot-capture"','"Erica Lina Qi (Zenie)"','"er
 INSERT INTO authors VALUES('"gs-buf"','"Erica Lina Qi (Zenie)"','"ericalinaqi@posteo.com"');
 INSERT INTO authors VALUES('"fd-fairy"','"Agnes"','"agnes.li@mf.me"');
 INSERT INTO authors VALUES('"flymake-hledger"','"Simon Michael"','"simon@joyful.com"');
+INSERT INTO authors VALUES('"gs-fun"','"Erica Lina Qi (Zenie)"','"ericalinaqi@posteo.com"');
 CREATE TABLE maintainers (package NOT NULL, name , email , PRIMARY KEY (package, name, email), FOREIGN KEY (package) REFERENCES packages (name) ON DELETE CASCADE);
 INSERT INTO maintainers VALUES('"abacus"','"Valvassori Moïse"','"moise@valvassori.org"');
 INSERT INTO maintainers VALUES('"actr-mode"','"Hedderik van Rijn"','"hvr-actrmode@van-rijn.org"');
@@ -101677,6 +101683,7 @@ INSERT INTO maintainers VALUES('"screenshot-capture"','"Erica Lina Qi (Zenie)"',
 INSERT INTO maintainers VALUES('"gs-buf"','"Erica Lina Qi (Zenie)"','"ericalinaqi@posteo.com"');
 INSERT INTO maintainers VALUES('"fd-fairy"','"Agnes"','"agnes.li@mf.me"');
 INSERT INTO maintainers VALUES('"flymake-hledger"','"Simon Michael"','"simon@joyful.com"');
+INSERT INTO maintainers VALUES('"gs-fun"','"Erica Lina Qi (Zenie)"','"ericalinaqi@posteo.com"');
 CREATE TABLE builtin_libraries (package NOT NULL, library NOT NULL, feature , FOREIGN KEY (package) REFERENCES packages (name) ON DELETE CASCADE);
 INSERT INTO builtin_libraries VALUES('"5x5"','"lisp/play/5x5.el"','5x5');
 INSERT INTO builtin_libraries VALUES('"add-log"','"lisp/vc/add-log.el"','add-log');
