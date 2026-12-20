@@ -8864,8 +8864,8 @@
 	path = attic/flycheck-mix
 	url = https://github.com/emacsattic/flycheck-mix
 [submodule "flycheck-mmark"]
-	path = mirror/flycheck-mmark
-	url = https://github.com/emacsmirror/flycheck-mmark
+	path = attic/flycheck-mmark
+	url = https://github.com/emacsattic/flycheck-mmark
 [submodule "flycheck-mypy"]
 	path = mirror/flycheck-mypy
 	url = https://github.com/emacsmirror/flycheck-mypy
