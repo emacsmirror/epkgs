@@ -28115,8 +28115,8 @@
 	path = mirror/zimports
 	url = https://github.com/emacsmirror/zimports
 [submodule "zine-mode"]
-	path = mirror/zine-mode
-	url = https://github.com/emacsmirror/zine-mode
+	path = attic/zine-mode
+	url = https://github.com/emacsattic/zine-mode
 [submodule "zk"]
 	path = mirror/zk
 	url = https://github.com/emacsmirror/zk
