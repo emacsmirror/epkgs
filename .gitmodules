@@ -18979,6 +18979,9 @@
 [submodule "org-zettelkasten"]
 	path = mirror/org-zettelkasten
 	url = https://github.com/emacsmirror/org-zettelkasten
+[submodule "org-zola"]
+	path = mirror/org-zola
+	url = https://github.com/emacsmirror/org-zola
 [submodule "org2blog"]
 	path = mirror/org2blog
 	url = https://github.com/emacsmirror/org2blog
