@@ -11812,6 +11812,9 @@
 [submodule "hexview-mode"]
 	path = attic/hexview-mode
 	url = https://github.com/emacsattic/hexview-mode
+[submodule "hey"]
+	path = mirror/hey
+	url = https://github.com/emacsmirror/hey
 [submodule "hfst-mode"]
 	path = mirror/hfst-mode
 	url = https://github.com/emacsmirror/hfst-mode
