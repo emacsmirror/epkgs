@@ -18133,6 +18133,9 @@
 [submodule "org-beautify-theme"]
 	path = mirror/org-beautify-theme
 	url = https://github.com/emacsmirror/org-beautify-theme
+[submodule "org-better-agenda"]
+	path = mirror/org-better-agenda
+	url = https://github.com/emacsmirror/org-better-agenda
 [submodule "org-board"]
 	path = mirror/org-board
 	url = https://github.com/emacsmirror/org-board
