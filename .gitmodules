@@ -940,6 +940,9 @@
 [submodule "arxiv-reader"]
 	path = attic/arxiv-reader
 	url = https://github.com/emacsattic/arxiv-reader
+[submodule "as-org"]
+	path = mirror/as-org
+	url = https://github.com/emacsmirror/as-org
 [submodule "as3-simple-mode"]
 	path = attic/as3-simple-mode
 	url = https://github.com/emacsattic/as3-simple-mode
