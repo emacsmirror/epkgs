@@ -3856,6 +3856,9 @@
 [submodule "consult-hoogle"]
 	path = mirror/consult-hoogle
 	url = https://github.com/emacsmirror/consult-hoogle
+[submodule "consult-jj"]
+	path = mirror/consult-jj
+	url = https://github.com/emacsmirror/consult-jj
 [submodule "consult-ls-git"]
 	path = mirror/consult-ls-git
 	url = https://github.com/emacsmirror/consult-ls-git
