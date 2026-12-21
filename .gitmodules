@@ -12589,6 +12589,9 @@
 [submodule "ilist"]
 	path = mirror/ilist
 	url = https://github.com/emacsmirror/ilist
+[submodule "ilist-plus"]
+	path = mirror/ilist-plus
+	url = https://github.com/emacsmirror/ilist-plus
 [submodule "ilocate-library"]
 	path = attic/ilocate-library
 	url = https://github.com/emacsattic/ilocate-library
