@@ -15811,6 +15811,9 @@
 [submodule "meow"]
 	path = mirror/meow
 	url = https://github.com/emacsmirror/meow
+[submodule "meow-ghostel"]
+	path = mirror/meow-ghostel
+	url = https://github.com/emacsmirror/meow-ghostel
 [submodule "meow-tree-sitter"]
 	path = mirror/meow-tree-sitter
 	url = https://github.com/emacsmirror/meow-tree-sitter
