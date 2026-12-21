@@ -15748,6 +15748,9 @@
 [submodule "mdired"]
 	path = mirror/mdired
 	url = https://github.com/emacsmirror/mdired
+[submodule "mdview"]
+	path = mirror/mdview
+	url = https://github.com/emacsmirror/mdview
 [submodule "media-files"]
 	path = attic/media-files
 	url = https://github.com/emacsattic/media-files
