@@ -24511,6 +24511,9 @@
 [submodule "suscolors-theme"]
 	path = mirror/suscolors-theme
 	url = https://github.com/emacsmirror/suscolors-theme
+[submodule "sv-kalender"]
+	path = mirror/sv-kalender
+	url = https://github.com/emacsmirror/sv-kalender
 [submodule "sv-kalender-namnsdagar"]
 	path = mirror/sv-kalender-namnsdagar
 	url = https://github.com/emacsmirror/sv-kalender-namnsdagar
