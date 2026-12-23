@@ -111283,6 +111283,7 @@ INSERT INTO gnu_elpa_recipes VALUES('internal','"gnosis"','t',NULL,NULL,NULL,'"l
 INSERT INTO gnu_elpa_recipes VALUES('internal','"keymap-popup"','t',NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"docs/keymap-popup.org"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"keymap-popup"');
 INSERT INTO gnu_elpa_recipes VALUES('github','"denote-data"','t','"https://github.com/protesilaos/denote-data"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"README.md"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"denote-data"');
 INSERT INTO gnu_elpa_recipes VALUES('codeberg','"key-game"','t','"https://codeberg.org/strawburster/key-game"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'"key-game"');
+INSERT INTO gnu_elpa_recipes VALUES('codeberg','"org-agenda-notify"','t','"https://codeberg.org/strawburster/org-agenda-notify"',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL);
 CREATE TABLE var_ignored_repos (k , v );
 INSERT INTO var_ignored_repos VALUES('"https://github.com/madara123pain/unique-emacs-theme-pack"','"limited appeal"');
 CREATE TABLE var_suspended (k , v );
