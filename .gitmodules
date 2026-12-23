@@ -6253,6 +6253,9 @@
 [submodule "egit"]
 	path = mirror/egit
 	url = https://github.com/emacsmirror/egit
+[submodule "eglot-csharp"]
+	path = mirror/eglot-csharp
+	url = https://github.com/emacsmirror/eglot-csharp
 [submodule "eglot-inactive-regions"]
 	path = mirror/eglot-inactive-regions
 	url = https://github.com/emacsmirror/eglot-inactive-regions
