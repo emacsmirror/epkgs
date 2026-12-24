@@ -446,8 +446,8 @@
 	path = mirror/ai-code
 	url = https://github.com/emacsmirror/ai-code
 [submodule "aider"]
-	path = mirror/aider
-	url = https://github.com/emacsmirror/aider
+	path = attic/aider
+	url = https://github.com/emacsattic/aider
 [submodule "aidermacs"]
 	path = mirror/aidermacs
 	url = https://github.com/emacsmirror/aidermacs
