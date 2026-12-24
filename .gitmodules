@@ -17513,8 +17513,8 @@
 	path = mirror/ob-agent-shell
 	url = https://github.com/emacsmirror/ob-agent-shell
 [submodule "ob-aider"]
-	path = mirror/ob-aider
-	url = https://github.com/emacsmirror/ob-aider
+	path = attic/ob-aider
+	url = https://github.com/emacsattic/ob-aider
 [submodule "ob-ammonite"]
 	path = attic/ob-ammonite
 	url = https://github.com/emacsattic/ob-ammonite
